@@ -1,0 +1,7 @@
+{
+  "server_address": "127.0.0.1:8000",
+  "workflow_path": "comfyui_text_to_img.json",
+  "client_id": "comfyui_image_gen_skill",
+  "timeout": 300.0,
+  "poll_interval": 1.0
+}
